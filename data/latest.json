@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:12:48+00:00",
+ "generated_at": "2026-12-19T01:34:30+00:00",
  "sample": false,
  "signals": {
   "regime": "defense",
@@ -16,22 +16,21 @@
   "regime_label": "防守"
  },
  "fx": {
-  "USDTWD": 33.096,
-  "JPYTWD": 0.205,
-  "fetched_at": "2026-12-18T13:12:42+00:00"
+  "USDTWD": 33.071,
+  "JPYTWD": 0.2048,
+  "fetched_at": "2026-12-19T01:34:24+00:00"
  },
  "quotes": {
   "^SOX": {
    "symbol": "^SOX",
    "category": "indices",
-   "price": 10180.0303,
-   "prev_close": 9369.9297,
-   "change_pct": 8.65,
-   "ma20": 9245.8365,
-   "ma30": 9449.127,
-   "ma60": 10651.6129,
+   "price": 10194.4121,
+   "prev_close": 10180.0303,
+   "change_pct": 0.14,
+   "ma20": 9284.5711,
+   "ma30": 9488.5694,
+   "ma60": 10613.3107,
    "spark": [
-    12399.3799,
     12456.0,
     12417.0498,
     12621.0,
@@ -120,11 +119,12 @@
     8886.0801,
     8840.1904,
     9369.9297,
-    10180.0303
+    10180.0303,
+    10194.4121
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:36+00:00",
+   "fetched_at": "2026-12-19T01:34:03+00:00",
    "error": null
   },
   "QQQ": {
@@ -230,7 +230,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:37+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "MU": {
@@ -336,7 +336,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:37+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "SNDK": {
@@ -442,7 +442,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:37+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "STX": {
@@ -548,7 +548,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:37+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "WDC": {
@@ -654,7 +654,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:38+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "TER": {
@@ -760,7 +760,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:38+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "LITE": {
@@ -866,7 +866,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:38+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "COHR": {
@@ -972,7 +972,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:38+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "MRVL": {
@@ -1078,7 +1078,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:38+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "ALAB": {
@@ -1184,7 +1184,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:04+00:00",
    "error": null
   },
   "AMKR": {
@@ -1290,7 +1290,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "GOOGL": {
@@ -1396,7 +1396,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "AMZN": {
@@ -1502,7 +1502,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "NVDA": {
@@ -1608,7 +1608,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "AVGO": {
@@ -1714,7 +1714,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:39+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "GLW": {
@@ -1820,7 +1820,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "INTC": {
@@ -1926,7 +1926,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "AMAT": {
@@ -2032,7 +2032,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "ONTO": {
@@ -2138,7 +2138,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "ASML": {
@@ -2244,7 +2244,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:05+00:00",
    "error": null
   },
   "UCTT": {
@@ -2350,7 +2350,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "KLIC": {
@@ -2456,7 +2456,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:40+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "BB": {
@@ -2562,7 +2562,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "WOLF": {
@@ -2668,7 +2668,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "CRDO": {
@@ -2774,7 +2774,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "NOK": {
@@ -2880,20 +2880,19 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "MRAAY": {
    "symbol": "MRAAY",
    "category": "us",
-   "price": 18.02,
-   "prev_close": 16.83,
-   "change_pct": 7.07,
-   "ma20": 16.4685,
-   "ma30": 16.268,
-   "ma60": 19.735,
+   "price": 17.47,
+   "prev_close": 18.02,
+   "change_pct": -3.05,
+   "ma20": 16.578,
+   "ma30": 16.378,
+   "ma60": 19.6138,
    "spark": [
-    24.11,
     26.51,
     25.83,
     26.03,
@@ -2982,24 +2981,24 @@
     15.96,
     15.97,
     16.83,
-    18.02
+    18.02,
+    17.47
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "KXIAY": {
    "symbol": "KXIAY",
    "category": "us",
-   "price": 6.32,
-   "prev_close": 5.69,
-   "change_pct": 11.07,
-   "ma20": 5.566,
-   "ma30": 5.515,
-   "ma60": 7.5423,
+   "price": 6.04,
+   "prev_close": 6.32,
+   "change_pct": -4.43,
+   "ma20": 5.627,
+   "ma30": 5.548,
+   "ma60": 7.4506,
    "spark": [
-    10.84,
     11.8167,
     11.3867,
     12.9167,
@@ -3088,24 +3087,24 @@
     5.38,
     5.21,
     5.69,
-    6.32
+    6.32,
+    6.04
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:41+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "IFNNY": {
    "symbol": "IFNNY",
    "category": "us",
-   "price": 51.98,
-   "prev_close": 49.52,
-   "change_pct": 4.97,
-   "ma20": 49.5915,
-   "ma30": 51.23,
-   "ma60": 56.8143,
+   "price": 53.79,
+   "prev_close": 51.98,
+   "change_pct": 3.48,
+   "ma20": 49.6375,
+   "ma30": 51.3573,
+   "ma60": 56.6305,
    "spark": [
-    72.93,
     71.65,
     71.68,
     71.54,
@@ -3194,11 +3193,12 @@
     47.27,
     47.51,
     49.52,
-    51.98
+    51.98,
+    53.79
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "PANW": {
@@ -3304,7 +3304,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "CRWD": {
@@ -3410,7 +3410,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "fetched_at": "2026-12-19T01:34:06+00:00",
    "error": null
   },
   "NET": {
@@ -3516,15 +3516,15 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "6515.TW": {
    "symbol": "6515.TW",
    "category": "tw",
-   "price": 3340.0,
+   "price": 3105.0,
    "prev_close": 3340.0,
-   "change_pct": 0.0,
+   "change_pct": -7.04,
    "ma20": 3376.75,
    "ma30": 3457.6667,
    "ma60": 4315.25,
@@ -3621,16 +3621,16 @@
     3105.0
    ],
    "partial": false,
-   "source": "yfinance+official-close",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "source": "yfinance",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "2330.TW": {
    "symbol": "2330.TW",
    "category": "tw",
-   "price": 2090.0,
+   "price": 2125.0,
    "prev_close": 2090.0,
-   "change_pct": 0.0,
+   "change_pct": 1.67,
    "ma20": 2148.75,
    "ma30": 2174.6667,
    "ma60": 2303.3333,
@@ -3727,16 +3727,16 @@
     2125.0
    ],
    "partial": false,
-   "source": "yfinance+official-close",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "source": "yfinance",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "2454.TW": {
    "symbol": "2454.TW",
    "category": "tw",
-   "price": 3610.0,
+   "price": 3630.0,
    "prev_close": 3610.0,
-   "change_pct": 0.0,
+   "change_pct": 0.55,
    "ma20": 3731.5,
    "ma30": 3759.6667,
    "ma60": 4078.8333,
@@ -3833,16 +3833,16 @@
     3630.0
    ],
    "partial": false,
-   "source": "yfinance+official-close",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "source": "yfinance",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "2327.TW": {
    "symbol": "2327.TW",
    "category": "tw",
-   "price": 351.0,
+   "price": 346.5,
    "prev_close": 351.0,
-   "change_pct": 0.0,
+   "change_pct": -1.28,
    "ma20": 351.1,
    "ma30": 359.9167,
    "ma60": 454.7583,
@@ -3939,16 +3939,16 @@
     346.5
    ],
    "partial": false,
-   "source": "yfinance+official-close",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "source": "yfinance",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "2308.TW": {
    "symbol": "2308.TW",
    "category": "tw",
-   "price": 1035.0,
+   "price": 1050.0,
    "prev_close": 1035.0,
-   "change_pct": 0.0,
+   "change_pct": 1.45,
    "ma20": 1068.75,
    "ma30": 1090.6667,
    "ma60": 1376.25,
@@ -4045,8 +4045,8 @@
     1050.0
    ],
    "partial": false,
-   "source": "yfinance+official-close",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "source": "yfinance",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "6187.TWO": {
@@ -4152,7 +4152,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:42+00:00",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "6223.TWO": {
@@ -4258,20 +4258,19 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:43+00:00",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "TWD=X": {
    "symbol": "TWD=X",
    "category": "fx",
-   "price": 33.096,
-   "prev_close": 33.067,
-   "change_pct": 0.09,
-   "ma20": 32.992,
-   "ma30": 32.9616,
-   "ma60": 32.606,
+   "price": 33.071,
+   "prev_close": 33.0989,
+   "change_pct": -0.08,
+   "ma20": 32.9979,
+   "ma30": 32.9721,
+   "ma60": 32.6276,
    "spark": [
-    31.9902,
     31.8503,
     31.8819,
     31.8151,
@@ -4360,22 +4359,23 @@
     33.0546,
     33.1039,
     33.067,
-    33.096
+    33.0989,
+    33.071
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:43+00:00",
+   "fetched_at": "2026-12-19T01:34:07+00:00",
    "error": null
   },
   "JPY=X": {
    "symbol": "JPY=X",
    "category": "fx",
-   "price": 161.477,
+   "price": 161.496,
    "prev_close": 162.144,
-   "change_pct": -0.41,
-   "ma20": 160.5069,
-   "ma30": 160.0874,
-   "ma60": 158.9787,
+   "change_pct": -0.4,
+   "ma20": 160.5079,
+   "ma30": 160.0881,
+   "ma60": 158.979,
    "spark": [
     159.223,
     159.34,
@@ -4466,11 +4466,11 @@
     161.762,
     161.793,
     162.144,
-    161.477
+    161.496
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2026-12-18T13:11:43+00:00",
+   "fetched_at": "2026-12-19T01:34:08+00:00",
    "error": null
   }
  },
@@ -4478,43 +4478,50 @@
   "GOOGL": {
    "expiry": "2027-12-17",
    "strike": 225.0,
-   "mid": 79.12,
-   "delta_est": 0.772,
-   "iv": 0.578,
-   "fetched_at": "2026-12-18T13:12:42+00:00"
+   "mid": 82.38,
+   "delta_est": 0.781,
+   "iv": 0.503,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
   },
   "AMZN": {
    "expiry": "2027-12-17",
    "strike": 210.0,
-   "mid": 74.53,
-   "delta_est": 0.766,
-   "iv": 0.611,
-   "fetched_at": "2026-12-18T13:12:42+00:00"
+   "mid": 77.55,
+   "delta_est": 0.777,
+   "iv": 0.505,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
   },
   "NVDA": {
    "expiry": "2027-12-17",
    "strike": 110.0,
-   "mid": 39.77,
-   "delta_est": 0.774,
-   "iv": 0.598,
-   "fetched_at": "2026-12-18T13:12:42+00:00"
+   "mid": 46.62,
+   "delta_est": 0.775,
+   "iv": 0.577,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
   },
   "MU": {
    "expiry": "2027-12-17",
    "strike": 690.0,
-   "mid": 260.65,
-   "delta_est": 0.778,
-   "iv": 0.531,
-   "fetched_at": "2026-12-18T13:12:42+00:00"
+   "mid": 251.65,
+   "delta_est": 0.768,
+   "iv": 0.642,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
   },
-  "TER": null,
+  "TER": {
+   "expiry": "2027-12-17",
+   "strike": 200.0,
+   "mid": 94.0,
+   "delta_est": 0.777,
+   "iv": 0.8,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
+  },
   "AVGO": {
    "expiry": "2027-12-17",
    "strike": 310.0,
-   "mid": 122.05,
-   "delta_est": 0.779,
-   "iv": 0.555,
-   "fetched_at": "2026-12-18T13:12:42+00:00"
+   "mid": 124.22,
+   "delta_est": 0.778,
+   "iv": 0.561,
+   "fetched_at": "2026-12-19T01:34:24+00:00"
   }
  }
 }
