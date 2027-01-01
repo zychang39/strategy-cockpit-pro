@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T03:05:15+00:00",
+ "generated_at": "2027-01-01T15:16:37+00:00",
  "sample": false,
  "signals": {
   "regime": "defense",
@@ -18,18 +18,18 @@
  },
  "fx": {
   "USDTWD": 33.0668,
-  "JPYTWD": 0.203,
-  "fetched_at": "2027-01-01T03:05:09+00:00"
+  "JPYTWD": 0.2034,
+  "fetched_at": "2027-01-01T15:16:26+00:00"
  },
  "quotes": {
   "^SOX": {
    "symbol": "^SOX",
    "category": "indices",
-   "price": 9339.9209,
+   "price": 9339.9199,
    "prev_close": 9491.3496,
    "change_pct": -1.6,
    "ma20": 9480.2965,
-   "ma30": 9413.9287,
+   "ma30": 9413.9286,
    "ma60": 10195.073,
    "spark": [
     11588.04,
@@ -121,11 +121,11 @@
     9825.0703,
     9634.7998,
     9491.3496,
-    9339.9209
+    9339.9199
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:16+00:00",
    "error": null
   },
   "QQQ": {
@@ -231,7 +231,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:16+00:00",
    "error": null
   },
   "MU": {
@@ -337,7 +337,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:16+00:00",
    "error": null
   },
   "SNDK": {
@@ -443,7 +443,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:16+00:00",
    "error": null
   },
   "STX": {
@@ -549,7 +549,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:16+00:00",
    "error": null
   },
   "WDC": {
@@ -655,7 +655,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:57+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "TER": {
@@ -761,7 +761,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "LITE": {
@@ -867,7 +867,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "COHR": {
@@ -973,7 +973,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "MRVL": {
@@ -1079,7 +1079,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "ALAB": {
@@ -1185,7 +1185,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:17+00:00",
    "error": null
   },
   "AMKR": {
@@ -1291,7 +1291,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:18+00:00",
    "error": null
   },
   "GOOGL": {
@@ -1397,7 +1397,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:18+00:00",
    "error": null
   },
   "AMZN": {
@@ -1503,7 +1503,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:18+00:00",
    "error": null
   },
   "NVDA": {
@@ -1609,7 +1609,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:18+00:00",
    "error": null
   },
   "AVGO": {
@@ -1715,7 +1715,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:18+00:00",
    "error": null
   },
   "GLW": {
@@ -1821,7 +1821,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:58+00:00",
+   "fetched_at": "2027-01-01T15:15:19+00:00",
    "error": null
   },
   "INTC": {
@@ -1927,7 +1927,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:19+00:00",
    "error": null
   },
   "AMAT": {
@@ -2033,7 +2033,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:19+00:00",
    "error": null
   },
   "ONTO": {
@@ -2139,7 +2139,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:19+00:00",
    "error": null
   },
   "ASML": {
@@ -2245,7 +2245,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:19+00:00",
    "error": null
   },
   "UCTT": {
@@ -2351,7 +2351,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:20+00:00",
    "error": null
   },
   "KLIC": {
@@ -2457,7 +2457,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:20+00:00",
    "error": null
   },
   "BB": {
@@ -2563,7 +2563,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:20+00:00",
    "error": null
   },
   "WOLF": {
@@ -2669,7 +2669,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:20+00:00",
    "error": null
   },
   "CRDO": {
@@ -2775,7 +2775,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:04:59+00:00",
+   "fetched_at": "2027-01-01T15:15:20+00:00",
    "error": null
   },
   "NOK": {
@@ -2881,18 +2881,18 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "MRAAY": {
    "symbol": "MRAAY",
    "category": "us",
-   "price": 15.75,
+   "price": 15.72,
    "prev_close": 15.9,
-   "change_pct": -0.94,
-   "ma20": 16.7285,
-   "ma30": 16.462,
-   "ma60": 18.2667,
+   "change_pct": -1.13,
+   "ma20": 16.727,
+   "ma30": 16.461,
+   "ma60": 18.2662,
    "spark": [
     22.44,
     22.44,
@@ -2983,22 +2983,22 @@
     16.28,
     16.18,
     15.9,
-    15.75
+    15.72
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "KXIAY": {
    "symbol": "KXIAY",
    "category": "us",
-   "price": 5.39,
+   "price": 5.42,
    "prev_close": 5.4,
-   "change_pct": -0.19,
-   "ma20": 5.756,
-   "ma30": 5.533,
-   "ma60": 6.6171,
+   "change_pct": 0.37,
+   "ma20": 5.7575,
+   "ma30": 5.534,
+   "ma60": 6.6176,
    "spark": [
     10.6667,
     10.5467,
@@ -3089,22 +3089,22 @@
     5.34,
     5.16,
     5.4,
-    5.39
+    5.42
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "IFNNY": {
    "symbol": "IFNNY",
    "category": "us",
-   "price": 51.07,
+   "price": 51.0,
    "prev_close": 51.8,
-   "change_pct": -1.41,
-   "ma20": 51.021,
-   "ma30": 50.704,
-   "ma60": 54.4915,
+   "change_pct": -1.54,
+   "ma20": 51.0175,
+   "ma30": 50.7017,
+   "ma60": 54.4903,
    "spark": [
     64.23,
     64.41,
@@ -3195,11 +3195,11 @@
     53.06,
     52.19,
     51.8,
-    51.07
+    51.0
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "PANW": {
@@ -3305,7 +3305,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "CRWD": {
@@ -3411,7 +3411,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:21+00:00",
    "error": null
   },
   "NET": {
@@ -3517,7 +3517,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:22+00:00",
    "error": null
   },
   "6515.TW": {
@@ -3623,7 +3623,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:22+00:00",
    "error": null
   },
   "2330.TW": {
@@ -3729,7 +3729,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:22+00:00",
    "error": null
   },
   "2454.TW": {
@@ -3835,7 +3835,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:00+00:00",
+   "fetched_at": "2027-01-01T15:15:22+00:00",
    "error": null
   },
   "2327.TW": {
@@ -3941,7 +3941,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:22+00:00",
    "error": null
   },
   "2308.TW": {
@@ -4047,7 +4047,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:23+00:00",
    "error": null
   },
   "6187.TWO": {
@@ -4153,7 +4153,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:23+00:00",
    "error": null
   },
   "6223.TWO": {
@@ -4259,7 +4259,7 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:23+00:00",
    "error": null
   },
   "TWD=X": {
@@ -4365,18 +4365,18 @@
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:23+00:00",
    "error": null
   },
   "JPY=X": {
    "symbol": "JPY=X",
    "category": "fx",
-   "price": 162.864,
+   "price": 162.55,
    "prev_close": 162.427,
-   "change_pct": 0.27,
-   "ma20": 161.6659,
-   "ma30": 160.9728,
-   "ma60": 159.6382,
+   "change_pct": 0.08,
+   "ma20": 161.6502,
+   "ma30": 160.9623,
+   "ma60": 159.633,
    "spark": [
     159.321,
     160.122,
@@ -4467,11 +4467,11 @@
     162.583,
     162.736,
     162.427,
-    162.864
+    162.55
    ],
    "partial": false,
    "source": "yfinance",
-   "fetched_at": "2027-01-01T03:05:01+00:00",
+   "fetched_at": "2027-01-01T15:15:23+00:00",
    "error": null
   }
  },
@@ -4482,7 +4482,7 @@
    "mid": 81.03,
    "delta_est": 0.784,
    "iv": 0.507,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:26+00:00"
   },
   "AMZN": {
    "expiry": "2027-12-17",
@@ -4490,7 +4490,7 @@
    "mid": 78.15,
    "delta_est": 0.788,
    "iv": 0.499,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:26+00:00"
   },
   "NVDA": {
    "expiry": "2027-12-17",
@@ -4498,7 +4498,7 @@
    "mid": 41.08,
    "delta_est": 0.765,
    "iv": 0.57,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:26+00:00"
   },
   "MU": {
    "expiry": "2027-12-17",
@@ -4506,7 +4506,7 @@
    "mid": 233.75,
    "delta_est": 0.772,
    "iv": 0.658,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:26+00:00"
   },
   "TER": {
    "expiry": "2028-01-21",
@@ -4514,7 +4514,7 @@
    "mid": 93.15,
    "delta_est": 0.779,
    "iv": 0.897,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:27+00:00"
   },
   "AVGO": {
    "expiry": "2028-01-21",
@@ -4522,7 +4522,7 @@
    "mid": 123.8,
    "delta_est": 0.774,
    "iv": 0.566,
-   "fetched_at": "2027-01-01T03:05:09+00:00"
+   "fetched_at": "2027-01-01T15:16:27+00:00"
   }
  }
 }
